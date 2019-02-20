@@ -10,7 +10,7 @@ Se reporter à la page [Installation](Installation) pour l'installation de l'ext
 
 L'utilisation de l'extension s'effectue en suivant les étapes :
 
-1. Naviguer sur une [place de marché](FAQ) en ligne, en [recherchant un produit](FAQ.md#comment-trouver-une-page-avec-des-revendeurs).
+1. Naviguer sur une [place de marché](FAQ) en ligne, en [recherchant un produit](FAQ#comment-trouver-une-page-avec-des-revendeurs).
 
 2. La [couleur](#codes-couleurs) de l'icône de l'extension change en fonction de la présence ou non d'un revendeur sur la page visitée.
 3. Ouvrir l'extension en cliquant sur son icône.
@@ -35,6 +35,6 @@ La couleur de l'icône de l'extension évolue en fonction de la page visitée.
 
 ### Lieu de livraison
 
-Le lieu de livraison est nécessaire pour [calculer l'estimation](FAQ.md#la-distance-ne-correspond-%C3%A0-la-distance-r%C3%A9elle). Il n'a pas besoin d'être précis : un simple nom de rue, ou de ville suffit.
+Le lieu de livraison est nécessaire pour [calculer l'estimation](FAQ#la-distance-ne-correspond-%C3%A0-la-distance-r%C3%A9elle). Il n'a pas besoin d'être précis : un simple nom de rue, ou de ville suffit.
 
 Lors de la première utilisation, l'extension tente de détecter la localisation de l'utilisateur, en se basant sur l'adresse IP communiquée par le navigateur internet. Ce mode de détection est approximatif, voire erroné en cas de connexion ne passant pas par un réseau Wifi (exemple : partage de connexion avec un smartphone).
