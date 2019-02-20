@@ -2,7 +2,7 @@
 
 ## Installation
 
-Se reporter à la page [Installation](Installation.md) pour l'installation de l'extension.
+Se reporter à la page [Installation](Installation) pour l'installation de l'extension.
 
 ## Utilisation
 
@@ -10,7 +10,7 @@ Se reporter à la page [Installation](Installation.md) pour l'installation de l'
 
 L'utilisation de l'extension s'effectue en suivant les étapes :
 
-1. Naviguer sur une [place de marché](FAQ.md) en ligne, en [recherchant un produit](FAQ.md#comment-trouver-une-page-avec-des-revendeurs).
+1. Naviguer sur une [place de marché](FAQ) en ligne, en [recherchant un produit](FAQ.md#comment-trouver-une-page-avec-des-revendeurs).
 
 2. La [couleur](#codes-couleurs) de l'icône de l'extension change en fonction de la présence ou non d'un revendeur sur la page visitée.
 3. Ouvrir l'extension en cliquant sur son icône.

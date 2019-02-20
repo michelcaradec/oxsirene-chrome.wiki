@@ -81,4 +81,4 @@ Enfin, on peut considérer que l'utilisateur déduira de lui-même que moins la 
 
 ## L'extension ne fonctionne pas
 
-Se reporter à la page Wiki [Résolution de problèmes](Resolution-problemes.md).
+Se reporter à la page Wiki [Résolution de problèmes](Resolution-problemes).

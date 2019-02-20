@@ -38,4 +38,4 @@ Néanmoins, un utilisateur avisé, ayant connaissance des services publics **[SI
 
 Ces opérations, prises individuellement, s'avèrent relativement simples. L'automatisation de leur enchaînement, actionnable en contexte (à partir de la page produit), devrait donc constituer un élément incitatif pour les utilisateurs.
 
-Ainsi est né le projet **[OxSirene](Etymologie.md)**, permettant de faciliter l'identification des revendeurs les plus proches.
+Ainsi est né le projet **[OxSirene](Etymologie)**, permettant de faciliter l'identification des revendeurs les plus proches.

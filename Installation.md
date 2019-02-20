@@ -11,7 +11,7 @@ Le [guide de démarrage](https://developer.chrome.com/extensions/getstarted) ind
 3. Ouvrir le **gestionnaire d'extensions** en saisissant dans la barre d'adresse l'URL `chrome://extensions`.
 4. Activer le **mode développeur** en cliquant sur l'interrupteur à bascule intitulé "Mode développeur".
 5. Cliquer sur le bouton "Chargez l'extension non empaquetée" et sélectionner le répertoire de l'extension.
-6. Une fois installée, l'extension apparaît dans le gestionnaire d'extensions, et est prête à être [utilisée](Prise-en-main.md).
+6. Une fois installée, l'extension apparaît dans le gestionnaire d'extensions, et est prête à être [utilisée](Prise-en-main).
 
 ![Extension installée](assets/extension_installed.png)
 
