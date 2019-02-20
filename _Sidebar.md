@@ -8,6 +8,6 @@
   - [[Outils|Outils]]
   - [[Retour d'expérience|Retour-d-experience]]
 - [[Etymologie|Etymologie]]
-- [[Localisation linguistique|Locatisation-linguistique]]
+- [[Localisation linguistique|Localisation-linguistique]]
 - [[Foire aux questions|FAQ]]
 - [[Résolution de problèmes|Resolution-problemes]]
