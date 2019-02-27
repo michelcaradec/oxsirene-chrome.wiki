@@ -9,6 +9,7 @@
 - [Pourquoi avoir choisi le navigateur Chrome](#pourquoi-avoir-choisi-le-navigateur-chrome)
 - [La distance ne correspond à la distance réelle](#la-distance-ne-correspond-%C3%A0-la-distance-r%C3%A9elle)
 - [Pourquoi ne pas afficher le bilan carbone](#pourquoi-ne-pas-afficher-le-bilan-carbone)
+- [Certains revendeurs sont absents de l'estimation](#certains-revendeurs-sont-absents-de-lestimation)
 - [L'extension ne fonctionne pas](#lextension-ne-fonctionne-pas)
 
 ## Quelles sont les places de marché supportées
@@ -20,7 +21,22 @@ Les places de marché supportées dans la version 0.1 sont :
 
 ## Comment trouver une page avec des revendeurs
 
-<!-- TODO : achats neuf-occasion pour Amazon -->
+Lors de la visite d'une page produit, l'extension tente de détecter la présence de revendeurs, et indique le résultat en faisant varier la [couleur de son icône](Prise-en-main#codes-couleurs).
+
+Selon le site de vente en ligne, les revendeurs ne sont pas systématiquement affichés sur la page produit, rendant la détection incomplète, voire impossible.
+
+Des liens permettent d'afficher la liste des revendeurs.
+
+Par exemple, sur **Amazon**, il est possible de cliquer sur un des liens suivants :
+
+- "*N* d'occasion à partir de".
+- "*N* neufs à partir de".
+
+Par exemple :
+
+![Trouver des revendeurs](assets/find_resellers.png)
+
+Une fois sur la page des revendeurs, l'extension sera en mesure de les détecter, entraînant le passage de son icône à la couleur verte.
 
 ## Est-il possible d'ajouter d'autres places de marché
 
@@ -78,6 +94,15 @@ Il y a néanmoins plusieurs inconnues dans cette équation, qui rendent son calc
 - Le mode de transport est inconnu. Même si l'on peut partir sur l'hypothèse d'un transport routier avec un camion de taille moyenne (encore faut-il s'entendre sur ce qu'est une taille moyenne), il restera à déterminer d'autres caractéristiques comme la consommation au kilomètre.
 
 Enfin, on peut considérer que l'utilisateur déduira de lui-même que moins la distance de livraison est grande, moins le bilan carbone sera important.
+
+## Certains revendeurs sont absents de l'estimation
+
+Il existe plusieurs raisons expliquant l'absence d'un revendeur de l'estimation, alors que celui-ci est présent dans la [page des revendeurs](#comment-trouver-une-page-avec-des-revendeurs) :
+
+- La détection des revendeurs ne porte que sur la **première page** des revendeurs. Les pages suivantes ne sont pas analysées, ce qui exclue de fait les revendeurs présents sur celles-ci.
+- Seuls les revendeurs dont la structure commerciale est **installée en France** sont pris en compte. Ceci s'explique par l'utilisation du service [SIRENE](https://www.sirene.fr/) [1], qui ne référence que les établissements présents sur le territoire français.
+
+- [1] [OxSirene-Server : Service SIRENE](https://github.com/michelcaradec/oxsirene-server/wiki/SIRENE).
 
 ## L'extension ne fonctionne pas
 

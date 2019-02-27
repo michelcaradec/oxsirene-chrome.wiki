@@ -19,8 +19,6 @@ Le [guide de démarrage](https://developer.chrome.com/extensions/getstarted) ind
 
 ![Icône extension](assets/logo.png)
 
-<!-- TODO : diffuser un package zippé. -->
-
 - [1] [How to Install Extensions From Outside the Chrome Web Store](https://www.howtogeek.com/120743/how-to-install-extensions-from-outside-the-chrome-web-store/).
 - [2] [Alternative Extension Distribution Options - Google Chrome](https://developer.chrome.com/extensions/external_extensions).
 

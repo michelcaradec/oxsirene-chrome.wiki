@@ -16,8 +16,9 @@ L'utilisation de l'extension s'effectue en suivant les étapes :
 3. Ouvrir l'extension en cliquant sur son icône.
 4. En cas de première utilisation, une [découverte de l'extension](#mode-découverte) est proposée.
 5. Indiquer le [lieu de la livraison](#lieu-de-livraison) (appuyer sur la touche <kbd>Entrée</kbd> pour valider).
-6. Lancement de la recherche.
-7. Inspection du résultat de la recherche.
+6. Cliquer sur l'icône "loupe" pour lancer l'estimation.
+7. L'analyse de la page produit et de ses revendeurs débute. Une barre de progression indique l'état d'avancement.
+8. Le résultat de l'analyse apparaît. La liste des revendeurs est triée par ordre de proximité.
 
 ### Mode découverte
 
