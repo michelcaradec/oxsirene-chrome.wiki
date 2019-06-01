@@ -10,4 +10,4 @@ La lecture de l'ebook [jQuery Succinctly](https://www.syncfusion.com/ebooks/jque
 
 Je n'ai connu que trop tardivement l'extension Visual Studio Code [Quokka.js](https://marketplace.visualstudio.com/items?itemName=WallabyJs.quokka-vscode) afin de facilement tester mon code Javascript.
 
-Pour le reste, le moteur de recherche [Qwant](https://www.qwant.com) s'est avéré être un allier précieux.
+Pour le reste, le moteur de recherche [Qwant](https://www.qwant.com) s'est avéré être un allié précieux.
